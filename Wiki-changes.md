@@ -11,7 +11,9 @@ Have only 5 main sections on the wiki i.e.,
   * Clone this wiki locally 
 
 The other pages will be moved to the documentation since they fall under either tutorial, developer reference, 
-or generally very technical details. The goal is to move to approximately 100 pages with enough high-level 
+or generally very technical details. 
+
+The goal is to move to approximately wiki 100 pages with enough high-level 
 overview of the project and major links. The following pages will be moved to the docs:
 
 - A method to return a cut section of any polygon geometry
