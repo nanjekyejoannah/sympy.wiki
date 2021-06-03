@@ -14,7 +14,7 @@ This documentation should live in the documentation as is, i.e., the link to the
 
 #### Development
 
-This is another section that makes mre sense in the docs, especialy given the details its has.
+This is another section that makes more sense in the docs, especially given the details it has.
 
 ![dev](https://github.com/nanjekyejoannah/sympy/blob/master/dev.PNG)
 
@@ -28,7 +28,7 @@ Am on the fence with this but I also think these details are technical enough to
 
 ### 2. Avail direct links to recent Downloads
 
-We should fully use this page by moving the the download links from the wiki to this page by chaing this page:
+We should fully use this page by moving the download links from the wiki to this page by changing this page:
 
 ![download1](https://github.com/nanjekyejoannah/sympy/blob/master/download1.PNG)
 
@@ -36,7 +36,7 @@ To have the latest download details:
 
 ![download2](https://github.com/nanjekyejoannah/sympy/blob/master/download2.PNG)
 
-We should have a note having a link to the older downloads, if possible we can also just mention the repository link. The main focus of this page is a direct downloads to the latest releases. My inspiration is a convinient page that looks like: https://www.pypy.org/download.html# .
+We should have a note having a link to the older downloads, if possible we can also just mention the repository link. The main focus of this page is direct downloads of the latest releases. My inspiration is a convenient page that looks like: https://www.pypy.org/download.html# .
 
 ### 3. Nit
 
