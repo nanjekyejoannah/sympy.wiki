@@ -2,8 +2,8 @@ I think the Wiki is very crowded. Let us have a few key project high-level detai
 The following actions will allow this:
 
 - Have only 5 main sections on the wiki i.e.,
-* Getting Stated
-* Quick links
+  * Getting Stated
+  * Quick links
 * Development
 * Project Ideas
 * GSOC
