@@ -94,9 +94,9 @@ The big table of contents will be changed to have the following sections in the 
 
 * Advanced topics
 
- - UD COre
- - Finite Difference Approximations to Derivatives
- - Classification of SymPy objects
+  - UD COre
+  - Finite Difference Approximations to Derivatives
+  - Classification of SymPy objects
 
 * Modules
 
@@ -153,43 +153,43 @@ The big table of contents will be changed to have the following sections in the 
   - Linear algebra
 
 * Maintainer reference
- - Closing an issue
- - Closing a PR
- - Deprecating policy
- - Writing release notes
- - Reviving pull requests
+  - Closing an issue
+  - Closing a PR
+  - Deprecating policy
+  - Writing release notes
+  - Reviving pull requests
 
 * Release Notes
- - Release Notes for 0.7.0
- - Release Notes for 0.7.1
- - Release Notes for 0.7.2
- - Release Notes for 0.7.3
- - Release Notes for 0.7.4
- - Release notes for 0.7.4.1
- - Release Notes for 0.7.5
- - Release Notes for 0.7.6
- - Release Notes for 0.7.6.1
- - Release Notes for 1.0
- - Release Notes for 1.1
- - Release notes for 1.1.1
- - Release Notes for 1.2
- - Release Notes for 1.3
- - Release Notes for 1.4
- - Release Notes for 1.5
- - Release Notes for 1.5.1
- - Release Notes for 1.6
- - Release Notes for 1.6.1
- - Release Notes for 1.6.2
- - Release Notes for 1.7
- - Release Notes for 1.7.1
- - Release Notes for 1.8
- - Release Notes for 1.9
- - Release Notes Old
+  - Release Notes for 0.7.0
+  - Release Notes for 0.7.1
+  - Release Notes for 0.7.2
+  - Release Notes for 0.7.3
+  - Release Notes for 0.7.4
+  - Release notes for 0.7.4.1
+  - Release Notes for 0.7.5
+  - Release Notes for 0.7.6
+  - Release Notes for 0.7.6.1
+  - Release Notes for 1.0
+  - Release Notes for 1.1
+  - Release notes for 1.1.1
+  - Release Notes for 1.2
+  - Release Notes for 1.3
+  - Release Notes for 1.4
+  - Release Notes for 1.5
+  - Release Notes for 1.5.1
+  - Release Notes for 1.6
+  - Release Notes for 1.6.1
+  - Release Notes for 1.6.2
+  - Release Notes for 1.7
+  - Release Notes for 1.7.1
+  - Release Notes for 1.8
+  - Release Notes for 1.9
+  - Release Notes Old
 
 * Projects / Ideas
 
-  - Roadmap
-  - Ideas
-  - Generic interface 
-  - Test automation 
-  - Unit systems 
+   - Roadmap
+   - Ideas
+   - Generic interface 
+   - Test automation 
+   - Unit systems 
