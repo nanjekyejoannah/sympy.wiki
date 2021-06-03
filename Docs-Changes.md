@@ -25,6 +25,9 @@ The big table of contents will be changed to have the following sections in the 
     - Run SymPy
     - Mpmath
     - Questions
+  - Running tests
+  - Sandbox
+  - 
 
 * Tutorials
 
@@ -88,6 +91,7 @@ The big table of contents will be changed to have the following sections in the 
     - Special Symbols
     - Getting help from within SymPy
   - Technical references
+  - The Zen of SymPy
 
 * Advanced topics
 
