@@ -27,7 +27,6 @@ The big table of contents will be changed to have the following sections in the 
     - Questions
   - Running tests
   - Sandbox
-  - 
 
 * Tutorials
 
@@ -101,57 +100,57 @@ The big table of contents will be changed to have the following sections in the 
 
 * Modules
 
- - abc
- - Algebras
- - Assumptions
- - Calculus
- - Category Theory
- - Code Generation
- - Combinatorics
- - Concrete
- - Core
- - Cryptography
- - Differential Geometry
- - Diophantine
- - Discrete
- - Numerical Evaluation
- - Functions
- - Geometry
- - Holonomic
- - Inequality Solvers
- - Integrals
- - Computing Integrals using Meijer G-Functions
- - The G-Function Integration Theorems
- - The Inverse Laplace Transform of a G-function
- - Implemented G-Function Formulae
- - Internal API Reference
- - Interactive
- - Lie Algebra
- - Logic
- - Matrices
- - Number Theory
- - Numeric Computation
- - ODE
- - Parsing
- - PDE
- - Physics
- - Plotting
- - Polynomial Manipulation
- - Printing
- - Term Rewriting
- - Series
- - Sets
- - Simplify
- - Solvers
- - Solveset
- - Stats
- - Tensor
- - Testing
- - Utilities
- - Vector
- - Combinatorics
- - Commutative algebra
- - Linear algabra
+  - abc
+  - Algebras
+  - Assumptions
+  - Calculus
+  - Category Theory
+  - Code Generation
+  - Combinatorics
+  - Concrete
+  - Core
+  - Cryptography
+  - Differential Geometry
+  - Diophantine
+  - Discrete
+  - Numerical Evaluation
+  - Functions
+  - Geometry
+  - Holonomic
+  - Inequality Solvers
+  - Integrals
+  - Computing Integrals using Meijer G-Functions
+  - The G-Function Integration Theorems
+  - The Inverse Laplace Transform of a G-function
+  - Implemented G-Function Formulae
+  - Internal API Reference
+  - Interactive
+  - Lie Algebra
+  - Logic
+  - Matrices
+  - Number Theory
+  - Numeric Computation
+  - ODE
+  - Parsing
+  - PDE
+  - Physics
+  - Plotting
+  - Polynomial Manipulation
+  - Printing
+  - Term Rewriting
+  - Series
+  - Sets
+  - Simplify
+  - Solvers
+  - Solveset
+  - Stats
+  - Tensor
+  - Testing
+  - Utilities
+  - Vector
+  - Combinatorics
+  - Commutative algebra
+  - Linear algebra
 
 * Maintainer reference
  - Closing an issue
