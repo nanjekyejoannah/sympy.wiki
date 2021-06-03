@@ -1,5 +1,5 @@
 Activity | Schedule | Deliverable | Status
---- | --- | ---
+--- | --- | --- | ---
 Audit the documentation | 17 May - 3 June | Presentation of initial audit  | Done
 Prepare final audit report | 3 - 17 June | Audit report | In progress
 Reorganize the website | 17 June - 8 July | A PR for the website | Not done
