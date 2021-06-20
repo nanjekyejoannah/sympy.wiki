@@ -3,3 +3,37 @@ Author: Joannah Nanjekye
 # Introduction
 
 SymPy documentation is currently difficult to navigate for users since the key topics are hidden in a big table of contents. After an audit of the documentation, this documentation discusses a way forward for the reorganization of the SymPy documentation. 
+
+# Objective
+
+The main aim of the reorganization is to achieve the following goals:
+
+- Reorganize the documentation using the [Diátaxis documentation structure](https://diataxis.fr/).
+- Migrate a few agreed-upon contents from the wiki pages.
+- Ensure the documentation pages are responsive
+
+# Proposed Documentation Structure
+
+As pointed out earlier, we propose the using the Diátaxis documentation structure. The structure dictates that the documentation is divided into four main parts; *Tutorials, How-to guides, Reference, and Explanation*. According to SymPy's needs, Diátaxis's four-category documentation structure works better than other tools we know of like DITA and Redhat's modular documentation system. The structure gives a clear scope and sets a clear tone on where each piece of information should go,  for both users and documentation authors.
+
+## Content for each of the Sections
+
+This is a discussion on what type of SymPy documentation should live in each of the Diátaxis documentation categories.
+
+**Getting Started**
+
+The section on installation from the documentation can be migrated to this category. This also includes sections like Idioms and antipatterns, The and "SymPy vs." that can be migrated from the wiki pages.
+
+**Tutorials**
+
+SymPy has documentation whose sole aim is to act as [tutorials](https://docs.sympy.org/latest/tutorial/index.html) on different topics of the project. This content on tutorials is the best fit for this section. We just need to do a bit of recording and reorder of the sections in the current tutorials documentation for better flow.
+
+Since we are trying to reorder and clear the tone of documentation, this section can include a new tutorial on how to write a tutorial for tutorial authors. This is debatable and I would understand if we left it out as out of scope or not a priority.
+
+**Reference**
+
+This category can have the SymPy Modules reference. As advised by Aaron, we can then have the clear distinction between public and internal APIs under this section too.
+
+**How-to Guides**
+
+The YmPy documentation under Gotchas and Pitfalls should perfectly fit in this category but we can also have the documentation style guide too under this section.
