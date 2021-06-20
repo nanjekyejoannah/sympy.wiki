@@ -36,4 +36,36 @@ This category can have the SymPy Modules reference. As advised by Aaron, we can 
 
 **How-to Guides**
 
-The YmPy documentation under Gotchas and Pitfalls should perfectly fit in this category but we can also have the documentation style guide too under this section.
+The SymPy documentation under Gotchas and Pitfalls should perfectly fit in this category but we can also have the documentation style guide too under this section.
+
+# Migrating pages
+
+We agreed that reordering and migrating pages from the wiki is out of scope of this project however we also pointed out sections from the wiki pages that could make sense to be migrated now, namely:
+
+- Idioms and antipatterns
+- The "SymPy vs." pages
+- SymPy papers
+- Args invariant
+- Automatic simplification
+
+The last two will require a rewrite to make them consistent with how documentation is written.
+
+# Responsiveness of Documentation
+
+To ensure the documentation scales on different screens, We should add some CSS/Js styles and apply appropriate classes to allow for responsive columns.
+
+# Detailed Documentation Structure
+
+In light of the discussion in this document, the following is the proposed new structure of the Sympy documentation.
+
+[Geting Started]()
+
+[Tutorials]()
+
+[How-to Guides]()
+
+[API Reference]()
+
+
+
+
