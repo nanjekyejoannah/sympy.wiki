@@ -178,7 +178,12 @@ Activity | Schedule | Deliverable | Status
 --- | --- | --- | ---
 Audit the documentation | 17 May - 3 June | Presentation of initial audit  | Done
 Prepare audit report | 3 - 17 June | Audit report | Done
-Work on website Layout | 17 June - 1 July | A PR consisting of the main sections of the docs| In Progress
+Work on website Layout | 17 June - 1 July | A PR consisting of the main sections of the docs| In progress
+Work on the "Getting started" Section | 1 July - 30 July | A PR of the "Getting started" Section| Not done
+Work on the "How-to Guides" Section | 1 Aug - 30 Aug | A PR of the "How-to Guides" Section| Not done
+Work on the "Technical reference" Section | 1 Sept - 30 Sept | A PR of the "Technical reference" Section| Not done
+Work on the "Explanation" Section | 1 Oct - 30 Oct | A PR of the "Explanation" Section| Not done
+Project finalization | 1 Nov - 16 Nov | A final project report and evaluation| Not done
 
 
 
