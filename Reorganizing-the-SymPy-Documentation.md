@@ -4,19 +4,19 @@ Author: Joannah Nanjekye
 
 SymPy documentation is currently difficult to navigate for users since the key topics are hidden in a big table of contents. After an audit of the documentation, this documentation discusses a way forward for the reorganization of the SymPy documentation. 
 
-## Objective
+## Scope
 
 The main aim of the reorganization is to achieve the following goals:
 
-- Reorganize the documentation using the [Diátaxis documentation structure](https://diataxis.fr/).
+- Reorganize the documentation following the [Diátaxis documentation structure](https://diataxis.fr/).
 - Migrate a few agreed-upon contents from the wiki pages.
-- Ensure the documentation pages are responsive
+- Ensure the documentation pages are responsive.
 
 ## Proposed Documentation Structure
 
-As pointed out earlier, we propose the using the Diátaxis documentation structure. The structure dictates that the documentation is divided into four main parts; *Tutorials, How-to guides, Reference, and Explanation*. According to SymPy's needs, Diátaxis's four-category documentation structure works better than other tools we know of like DITA and Redhat's modular documentation system. The structure gives a clear scope and sets a clear tone on where each piece of information should go,  for both users and documentation authors.
+As pointed out earlier, we propose using the Diátaxis documentation structure. The structure dictates that the documentation is divided into four main parts; *Getting started, How-to guides, Reference, and Explanation*. According to SymPy's needs, Diátaxis's four-category documentation structure works better than other tools we know of like DITA and Redhat's modular documentation system. The structure gives a clear scope and sets a clear tone on where each piece of information should go,  for both users and documentation authors.
 
-##3 Content for each of the Sections
+### Content for each of the Sections
 
 This is a discussion on what type of SymPy documentation should live in each of the Diátaxis documentation categories.
 
