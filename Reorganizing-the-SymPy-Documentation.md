@@ -59,12 +59,117 @@ To ensure the documentation scales on different screens, We should add some CSS/
 In light of the discussion in this document, the following is the proposed new structure of the Sympy documentation.
 
 [Geting Started]()
+* [What is SymPy]()
+  - How it works
+  - Architecture
+  - SymPy vs Other libraries
+  - SymPy Development Team
+  - License
+  - SymPy Papers
+  - Citing SymPy
+  - Planet SymPy
+  - SymPy logos
+  - Blogs, News, Magazines
+  - Financial and Infrastructure Support
+  - FAQ
+* [Installation]()
+    - Anaconda
+    - Git
+    - Other Methods
+    - Run SymPy
+    - Mpmath
+    - Questions
+* [SymPy Tutorial]()
+    - Preliminaries
+    - Introduction
+    - Gotchas
+    - Basic Operations
+    - Printing
+    - Simplification
+    - Calculus
+    - Solvers
+    - Matrices
+    - Advanced Expression Manipulation
 
-[Tutorials]()
+[Explanation]()
+* [Gotchas and Pitfalls]()
+    - Introduction
+    - Equals Signs (=)
+    - Variables
+    - Symbolic Expressions
+    - Special Symbols
+    - Getting help from within SymPy
+* [SymPy Special Topics]()
+    - Introduction
+    - Finite Difference Approximations to Derivatives
+    - Classification of SymPy objects
 
 [How-to Guides]()
+* [SymPy Documentation Style Guide]()
+    - General Guidelines
+    - Types of Documentation
+    - Getting Started
+    - Narrative Documentation Guidelines
+    - Docstring Guidelines
+    - Sample Docstring
+    - Docstrings for Classes that are Mathematical Functions
+    - Best Practices for Writing Docstrings
+    - Importing Docstrings into the Sphinx Documentation
+    - Cross-Referencing
 
 [API Reference]()
+* [Public Modules]()
+    - abc
+    - Algebras
+    - Assumptions
+    - Calculus
+    - Category Theory
+    - Code Generation
+    - Combinatorics
+    - Concrete
+    - Core
+    - Cryptography
+    - Differential Geometry
+    - Diophantine
+    - Discrete
+    - Numerical Evaluation
+    - Functions
+    - Geometry
+    - Holonomic
+    - Inequality Solvers
+    - Integrals
+    - Computing Integrals using Meijer G-Functions
+    - The G-Function Integration Theorems
+    - The Inverse Laplace Transform of a G-function
+    - Implemented G-Function Formulae
+    - Internal API Reference
+    - Interactive
+    - Lie Algebra
+    - Logic
+    - Matrices
+    - Number Theory
+    - Numeric Computation
+    - ODE
+    - Parsing
+    - PDE
+    - Physics
+    - Plotting
+    - Polynomial Manipulation
+    - Printing
+    - Term Rewriting
+    - Series
+    - Sets
+    - Simplify
+    - Solvers
+    - Solveset
+    - Stats
+    - Tensor
+    - Testing
+    - Utilities
+    - Vector
+
+* [Internal Modules]()
+    - Decorator
 
 
 
