@@ -177,8 +177,8 @@ In light of the discussion in this document, the following is the proposed new s
 Activity | Schedule | Deliverable | Status
 --- | --- | --- | ---
 Audit the documentation | 17 May - 3 June | Presentation of initial audit  | Done
-Prepare final audit report | 3 - 17 June | Audit report | Done
-Work on Doc website Layout | 17 June - 1 July | A PR wit consisting of main sections in the documentation | in Progress
+Prepare audit report | 3 - 17 June | Audit report | Done
+Work on website Layout | 17 June - 1 July | A PR consisting of the main sections of the docs| In Progress
 
 
 
