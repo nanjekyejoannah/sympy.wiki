@@ -185,6 +185,12 @@ Work on the "Technical reference" Section | 1 Sept - 30 Sept | A PR of the "Tech
 Work on the "Explanation" Section | 1 Oct - 30 Oct | A PR of the "Explanation" Section| Not done
 Project finalization | 1 Nov - 16 Nov | A final project report and evaluation| Not done
 
+## Conclusion
+
+I have discussed an action plan for the work in the project including a schedule.
+This schedule assumes a 10 hour/week work, which means a months-work is the 
+equivalent of 1 weeks' work.
+
 
 
 
