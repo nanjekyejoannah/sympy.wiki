@@ -172,7 +172,14 @@ In light of the discussion in this document, the following is the proposed new s
 * [Internal Modules]()
     - Decorator
 
-## 
+## Schedule
+
+Activity | Schedule | Deliverable | Status
+--- | --- | --- | ---
+Audit the documentation | 17 May - 3 June | Presentation of initial audit  | Done
+Prepare final audit report | 3 - 17 June | Audit report | Done
+Work on Doc website Layout | 17 June - 1 July | An initial PR with the layout of main documentation sections | in Progress
+
 
 
 
