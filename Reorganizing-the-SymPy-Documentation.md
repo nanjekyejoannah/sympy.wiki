@@ -16,13 +16,13 @@ The main aim of the reorganization is to achieve the following goals:
 
 As pointed out earlier, we propose using the Diátaxis documentation structure. The structure dictates that the documentation is divided into four main parts; *Getting started, How-to guides, Reference, and Explanation*. According to SymPy's needs, Diátaxis's four-category documentation structure works better than other tools we know of like DITA and Redhat's modular documentation system. The structure gives a clear scope and sets a clear tone on where each piece of information should go,  for both users and documentation authors.
 
-### Content for each of the Sections
+### Content for each of the categories
 
 This is a discussion on what type of SymPy documentation should live in each of the Diátaxis documentation categories.
 
 **Getting Started**
 
-The section on installation from the documentation can be migrated to this category. This also includes sections like Idioms and antipatterns, The and "SymPy vs." that can be migrated from the wiki pages.
+The sections on installation and tutorial from the documentation can be migrated to this category. In addition, we propose collecting any other information and quick links under a common "About SymPy" section, also in this category. See the detailed table of contents the full layout of sections.
 
 **Tutorials**
 
