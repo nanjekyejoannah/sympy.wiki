@@ -30,7 +30,7 @@ The documentation style guide, including i=any information on how to write tutor
 
 **Reference**
 
-This category can have the SymPy Modules reference. As advised by Aaron, we can then have the clear distinction between public and internal APIs under this section too.
+This category can have the SymPy Modules reference. As advised by Aaron, we can then have the clear distinction between public and internal APIs.
 
 **Explanation**
 
@@ -38,7 +38,7 @@ The SymPy documentation under Gotchas and Pitfalls should perfectly fit in this 
 
 ## Migrating Pages from the Wiki
 
-We agreed that reordering and migrating pages from the wiki is out of scope of this project however we also pointed out sections from the wiki pages that could make sense to be migrated now, namely:
+We agreed that reordering and migrating pages from the wiki is out of the scope of this project however we also pointed out that there are sections from the wiki pages that could make sense to be migrated now, namely:
 
 - Idioms and antipatterns
 - The "SymPy vs." pages
@@ -46,15 +46,15 @@ We agreed that reordering and migrating pages from the wiki is out of scope of t
 - Args invariant
 - Automatic simplification
 
-The last two will require a rewrite to make them consistent with how documentation is written.
+The last two will require a rewrite to make them consistent with the general documentation tone.
 
-# Responsiveness of Documentation
+## Responsiveness of Documentation
 
-To ensure the documentation scales on different screens, We should add some CSS/Js styles and apply appropriate classes to allow for responsive columns.
+To ensure the documentation scales on different screens, we should add some CSS/Js styles and apply appropriate classes to allow for responsive columns.
 
 ## Detailed Documentation Structure
 
-In light of the discussion in this document, the following is the proposed new structure of the Sympy documentation.
+In light of the discussion in this document, the following is the proposed new structure of the SymPy documentation.
 
 [Geting Started]()
 * [About SymPy]()
