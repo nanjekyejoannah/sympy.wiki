@@ -1,10 +1,10 @@
 Author: Joannah Nanjekye
 
-# Introduction
+## Introduction
 
 SymPy documentation is currently difficult to navigate for users since the key topics are hidden in a big table of contents. After an audit of the documentation, this documentation discusses a way forward for the reorganization of the SymPy documentation. 
 
-# Objective
+## Objective
 
 The main aim of the reorganization is to achieve the following goals:
 
@@ -12,11 +12,11 @@ The main aim of the reorganization is to achieve the following goals:
 - Migrate a few agreed-upon contents from the wiki pages.
 - Ensure the documentation pages are responsive
 
-# Proposed Documentation Structure
+## Proposed Documentation Structure
 
 As pointed out earlier, we propose the using the Diátaxis documentation structure. The structure dictates that the documentation is divided into four main parts; *Tutorials, How-to guides, Reference, and Explanation*. According to SymPy's needs, Diátaxis's four-category documentation structure works better than other tools we know of like DITA and Redhat's modular documentation system. The structure gives a clear scope and sets a clear tone on where each piece of information should go,  for both users and documentation authors.
 
-## Content for each of the Sections
+##3 Content for each of the Sections
 
 This is a discussion on what type of SymPy documentation should live in each of the Diátaxis documentation categories.
 
@@ -38,7 +38,7 @@ This category can have the SymPy Modules reference. As advised by Aaron, we can 
 
 The SymPy documentation under Gotchas and Pitfalls should perfectly fit in this category but we can also have the documentation style guide too under this section.
 
-# Migrating pages
+## Migrating Pages from the Wiki
 
 We agreed that reordering and migrating pages from the wiki is out of scope of this project however we also pointed out sections from the wiki pages that could make sense to be migrated now, namely:
 
@@ -54,7 +54,7 @@ The last two will require a rewrite to make them consistent with how documentati
 
 To ensure the documentation scales on different screens, We should add some CSS/Js styles and apply appropriate classes to allow for responsive columns.
 
-# Detailed Documentation Structure
+## Detailed Documentation Structure
 
 In light of the discussion in this document, the following is the proposed new structure of the Sympy documentation.
 
@@ -171,6 +171,8 @@ In light of the discussion in this document, the following is the proposed new s
 
 * [Internal Modules]()
     - Decorator
+
+## 
 
 
 
