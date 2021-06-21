@@ -59,11 +59,10 @@ To ensure the documentation scales on different screens, We should add some CSS/
 In light of the discussion in this document, the following is the proposed new structure of the Sympy documentation.
 
 [Geting Started]()
-* [What is SymPy]()
+* [About SymPy]()
   - How it works
   - Architecture
   - SymPy vs Other libraries
-  - SymPy Development Team
   - License
   - SymPy Papers
   - Citing SymPy
@@ -103,6 +102,8 @@ In light of the discussion in this document, the following is the proposed new s
     - Introduction
     - Finite Difference Approximations to Derivatives
     - Classification of SymPy objects
+    - Args invariant
+    - Automatic simplification
 
 [How-to Guides]()
 * [SymPy Documentation Style Guide]()
