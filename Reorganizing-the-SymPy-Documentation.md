@@ -22,21 +22,19 @@ This is a discussion on what type of SymPy documentation should live in each of 
 
 **Getting Started**
 
-The sections on installation and tutorial from the documentation can be migrated to this category. In addition, we propose collecting any other information and quick links under a common "About SymPy" section, also in this category. See the detailed table of contents the full layout of sections.
+The sections on installation and tutorial from the documentation can be migrated to this category. In addition, we propose collecting any other information and quick links under a common "About SymPy" section, also in this category. See the detailed table of contents for the full layout of sections.
 
-**Tutorials**
+**How-to Guides**
 
-SymPy has documentation whose sole aim is to act as [tutorials](https://docs.sympy.org/latest/tutorial/index.html) on different topics of the project. This content on tutorials is the best fit for this section. We just need to do a bit of recording and reorder of the sections in the current tutorials documentation for better flow.
-
-Since we are trying to reorder and clear the tone of documentation, this section can include a new tutorial on how to write a tutorial for tutorial authors. This is debatable and I would understand if we left it out as out of scope or not a priority.
+The documentation style guide, including i=any information on how to write tutorials and documentation, should go in this category.
 
 **Reference**
 
 This category can have the SymPy Modules reference. As advised by Aaron, we can then have the clear distinction between public and internal APIs under this section too.
 
-**How-to Guides**
+**Explanation**
 
-The SymPy documentation under Gotchas and Pitfalls should perfectly fit in this category but we can also have the documentation style guide too under this section.
+The SymPy documentation under Gotchas and Pitfalls should perfectly fit in this category but we can also have the documentation on SymPy special topics here as well.
 
 ## Migrating Pages from the Wiki
 
@@ -117,6 +115,8 @@ In light of the discussion in this document, the following is the proposed new s
     - Best Practices for Writing Docstrings
     - Importing Docstrings into the Sphinx Documentation
     - Cross-Referencing
+* [How to Contribute to Docs]()
+* [How to Write a Tutorial]()
 
 [API Reference]()
 * [Public Modules]()
@@ -188,8 +188,7 @@ Project finalization | 1 Nov - 16 Nov | A final project report and evaluation| N
 ## Conclusion
 
 I have discussed an action plan for the work in the project including a schedule.
-This schedule assumes a 10 hour/week work, which means a months-work is the 
-equivalent of 1 weeks' work.
+This schedule assumes a 10 hour/week work, which means a months-work is the equivalent of 1 weeks' work.
 
 
 
